@@ -1,0 +1,334 @@
+{
+  "base": "http://127.0.0.1:4175",
+  "original": "http://127.0.0.1:4173",
+  "ranAt": "2026-12-30T09:54:48.118Z",
+  "passed": 65,
+  "failed": 0,
+  "results": [
+    {
+      "name": "GET status 200",
+      "ok": true,
+      "detail": "got 200"
+    },
+    {
+      "name": "GET status Cache-Control no-store",
+      "ok": true,
+      "detail": "no-store"
+    },
+    {
+      "name": "GET status shape",
+      "ok": true,
+      "detail": "profile,provider,counts,integrations"
+    },
+    {
+      "name": "GET status counts match seed",
+      "ok": true,
+      "detail": "{\"research\":1,\"drafts\":1,\"campaigns\":0,\"audit\":7}"
+    },
+    {
+      "name": "GET status response keys match original",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "GET status provider keys match original",
+      "ok": true,
+      "detail": "migrated=provider,status,model,baseUrl,externalDataConsentRequired,error original=provider,status,model,baseUrl,externalDataConsentRequired,error"
+    },
+    {
+      "name": "GET status integrations keys match original",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "GET profile 200 + no-store",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "GET profile matches original profile",
+      "ok": true,
+      "detail": "seed profile equals original stored profile"
+    },
+    {
+      "name": "GET drafts seed fallback",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "name": "GET research seed fallback",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "name": "GET chat seed fallback",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "fresh store directory stays empty before any write (read-only seed fallback)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "PUT profile 200",
+      "ok": true,
+      "detail": "got 200"
+    },
+    {
+      "name": "PUT profile merges fields",
+      "ok": true,
+      "detail": "{\"name\":\"MoonZee Test\",\"website\":\"https://moonzee.xyz/test\",\"category\":\"Web3 / Cryptocurrency / Solana ecosystem\",\"token\":\"MNZ\",\"objective\":\"Updated objective\",\"marketingObjective\":\"Updated marketing objective\",\"secondaryObjectives\":[\"Brand awareness\",\"Organic reach\",\"Website visits\",\"Community growth\",\"Legitimate lead generation\"]}"
+    },
+    {
+      "name": "PUT profile sets updatedAt ISO",
+      "ok": true,
+      "detail": "2026-12-30T09:54:44.462Z"
+    },
+    {
+      "name": "PUT profile persisted across requests",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "PUT profile bumps audit count",
+      "ok": true,
+      "detail": "8"
+    },
+    {
+      "name": "invalid JSON -> 400 Invalid JSON body",
+      "ok": true,
+      "detail": "400 {\"error\":\"Invalid JSON body.\"}"
+    },
+    {
+      "name": "array JSON body -> 400 Invalid JSON body",
+      "ok": true,
+      "detail": "400 {\"error\":\"Invalid JSON body.\"}"
+    },
+    {
+      "name": "body > 1 MB -> 413",
+      "ok": true,
+      "detail": "413 {\"error\":\"Request body exceeds the 1 MB limit.\"}"
+    },
+    {
+      "name": "PUT body > 1 MB -> 413",
+      "ok": true,
+      "detail": "413"
+    },
+    {
+      "name": "POST research empty question -> 400",
+      "ok": true,
+      "detail": "400 {\"error\":\"A research question is required.\"}"
+    },
+    {
+      "name": "POST research (SSRF sources) -> 200",
+      "ok": true,
+      "detail": "200 in 492ms"
+    },
+    {
+      "name": "research report shape",
+      "ok": true,
+      "detail": "id,question,createdAt,sources,evidenceNote,searchError,status,output,error,provider"
+    },
+    {
+      "name": "SSRF candidates are never retrieved",
+      "ok": true,
+      "detail": "[[\"http://127.0.0.1/\",\"failed\",\"Only public HTTPS sources on the standard port are supported.\"],[\"https://localhost/\",\"failed\",\"Local network sources are not allowed.\"],[\"https://169.254.169.254/latest/meta-data/\",\"failed\",\"Source does not resolve exclusively to public IP addresses.\"]]"
+    },
+    {
+      "name": "non-HTTPS source rejected with protocol error",
+      "ok": true,
+      "detail": "{\"title\":\"http://127.0.0.1/\",\"url\":\"http://127.0.0.1/\",\"retrievedAt\":\"2026-12-30T09:54:45.046Z\",\"status\":\"failed\",\"error\":\"Only public HTTPS sources on the standard port are supported.\"}"
+    },
+    {
+      "name": "localhost source rejected as local network",
+      "ok": true,
+      "detail": "{\"title\":\"https://localhost/\",\"url\":\"https://localhost/\",\"retrievedAt\":\"2026-12-30T09:54:45.046Z\",\"status\":\"failed\",\"error\":\"Local network sources are not allowed.\"}"
+    },
+    {
+      "name": "link-local metadata IP rejected",
+      "ok": true,
+      "detail": "{\"title\":\"https://169.254.169.254/latest/meta-data/\",\"url\":\"https://169.254.169.254/latest/meta-data/\",\"retrievedAt\":\"2026-12-30T09:54:45.046Z\",\"status\":\"failed\",\"error\":\"Source does not resolve exclusively to public IP addresses.\"}"
+    },
+    {
+      "name": "research status is coherent with provider/sources",
+      "ok": true,
+      "detail": "no-sources"
+    },
+    {
+      "name": "research output null unless generated",
+      "ok": true,
+      "detail": "no-sources output=object"
+    },
+    {
+      "name": "POST research (IPv6 loopback + official site) -> 200",
+      "ok": true,
+      "detail": "200 in 1307ms total"
+    },
+    {
+      "name": "IPv6 loopback rejected",
+      "ok": true,
+      "detail": "{\"title\":\"https://[::1]/\",\"url\":\"https://[::1]/\",\"retrievedAt\":\"2026-12-30T09:54:45.192Z\",\"status\":\"failed\",\"error\":\"Source does not resolve exclusively to public IP addresses.\"}"
+    },
+    {
+      "name": "research status is coherent with provider/sources (2)",
+      "ok": true,
+      "detail": "needs-provider"
+    },
+    {
+      "name": "research persisted at front of list",
+      "ok": true,
+      "detail": "research-06478e9c-3e97-4478-9f99-13c97bda1f24 vs research-06478e9c-3e97-4478-9f99-13c97bda1f24"
+    },
+    {
+      "name": "POST research without explicit sources -> 200 report",
+      "ok": true,
+      "detail": "200 status=needs-provider searchError=none"
+    },
+    {
+      "name": "POST chat missing message -> 400",
+      "ok": true,
+      "detail": "400 {\"error\":\"A message is required.\"}"
+    },
+    {
+      "name": "POST chat invalid language -> 400",
+      "ok": true,
+      "detail": "400 {\"error\":\"Choose English, Urdu, or Roman Urdu.\"}"
+    },
+    {
+      "name": "POST chat English -> 200 entry",
+      "ok": true,
+      "detail": "200 {\"id\":\"chat-9c2e76c5-3ca2-42bd-bfb6-3b72763f1b8f\",\"message\":\"How should MoonZee talk about its presale?\",\"language\":\"English\",\"answer\":null,\"error\":\"No Ollama model is installed or"
+    },
+    {
+      "name": "chat entry shape/flags",
+      "ok": true,
+      "detail": "id,message,language,answer,error,languageStatus,createdAt,provider,externalActionTaken"
+    },
+    {
+      "name": "POST chat Urdu -> 200 entry",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "POST chat Roman Urdu -> 200 entry",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "chat entries persisted in order",
+      "ok": true,
+      "detail": "6 entries"
+    },
+    {
+      "name": "chat without provider records error and null answer",
+      "ok": true,
+      "detail": "{\"answer\":null,\"error\":\"No Ollama model is installed or selected.\",\"languageStatus\":\"not-generated\"}"
+    },
+    {
+      "name": "POST draft invalid platform -> 400",
+      "ok": true,
+      "detail": "400 {\"error\":\"Choose X, Instagram, Facebook, TikTok, or YouTube.\"}"
+    },
+    {
+      "name": "POST draft missing objective -> 400",
+      "ok": true,
+      "detail": "400 {\"error\":\"A content objective is required.\"}"
+    },
+    {
+      "name": "POST draft invalid language -> 400",
+      "ok": true,
+      "detail": "400 {\"error\":\"Choose English, Urdu, or Roman Urdu.\"}"
+    },
+    {
+      "name": "POST draft valid -> 200",
+      "ok": true,
+      "detail": "200 {\"id\":\"draft-faab9f6d-0436-492a-b977-29233c7cc472\",\"platform\":\"X\",\"objective\":\"Community education\",\"audience\":\"Web3 community\",\"language\":\"English\",\"tone\":\"Clear\",\"content\":\"\",\"st"
+    },
+    {
+      "name": "draft entry shape/flags",
+      "ok": true,
+      "detail": "id,platform,objective,audience,language,tone,content,status,languageStatus,approved,createdAt,updatedAt,error,provider,externalActionTaken"
+    },
+    {
+      "name": "draft without provider: status needs-provider, empty content",
+      "ok": true,
+      "detail": "{\"status\":\"needs-provider\",\"content\":\"\",\"error\":\"No Ollama model is installed or selected.\",\"languageStatus\":\"not-generated\"}"
+    },
+    {
+      "name": "PATCH draft invalid action -> 400",
+      "ok": true,
+      "detail": "400 {\"error\":\"Choose edit or approve.\"}"
+    },
+    {
+      "name": "PATCH draft non-string content -> 400",
+      "ok": true,
+      "detail": "400 {\"error\":\"Edited content must be text.\"}"
+    },
+    {
+      "name": "PATCH draft edit -> 200 normalized",
+      "ok": true,
+      "detail": "200 {\"id\":\"draft-faab9f6d-0436-492a-b977-29233c7cc472\",\"platform\":\"X\",\"objective\":\"Community education\",\"audience\":\"Web3 community\",\"language\":\"English\",\"tone\":\"Clear\",\"content\":\"Edite"
+    },
+    {
+      "name": "PATCH draft approve -> 200 approved",
+      "ok": true,
+      "detail": "200 {\"id\":\"draft-faab9f6d-0436-492a-b977-29233c7cc472\",\"platform\":\"X\",\"objective\":\"Community education\",\"audience\":\"Web3 community\",\"language\":\"English\",\"tone\":\"Clear\",\"content\":\"Edite"
+    },
+    {
+      "name": "PATCH draft edit to empty unapproves",
+      "ok": true,
+      "detail": "200 {\"id\":\"draft-faab9f6d-0436-492a-b977-29233c7cc472\",\"platform\":\"X\",\"objective\":\"Community education\",\"audience\":\"Web3 community\",\"language\":\"English\",\"tone\":\"Clear\",\"content\":\"\",\"st"
+    },
+    {
+      "name": "PATCH approve empty draft -> 400",
+      "ok": true,
+      "detail": "400 {\"error\":\"A draft needs content before it can be approved.\"}"
+    },
+    {
+      "name": "PATCH unknown draft -> 404",
+      "ok": true,
+      "detail": "404 {\"error\":\"Draft not found.\"}"
+    },
+    {
+      "name": "PATCH invalid JSON -> 400",
+      "ok": true,
+      "detail": "400"
+    },
+    {
+      "name": "PATCH body > 1 MB -> 413",
+      "ok": true,
+      "detail": "413"
+    },
+    {
+      "name": "draft persisted at front of list",
+      "ok": true,
+      "detail": "2"
+    },
+    {
+      "name": "state.json + moonzee-profile.json written",
+      "ok": true,
+      "detail": "moonzee-profile.json,state.json"
+    },
+    {
+      "name": "no temporary files left behind",
+      "ok": true,
+      "detail": "moonzee-profile.json,state.json"
+    },
+    {
+      "name": "disk state valid & audited",
+      "ok": true,
+      "detail": "audit=18"
+    },
+    {
+      "name": "disk state preserves collections",
+      "ok": true,
+      "detail": "{\"research\":4,\"drafts\":2,\"conversations\":6,\"campaigns\":0}"
+    },
+    {
+      "name": "disk profile valid",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

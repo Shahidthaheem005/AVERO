@@ -1,0 +1,59 @@
+{
+  "format": "avero-profile",
+  "version": 1,
+  "business": {
+    "name": "MoonZee",
+    "website": "https://moonzee.xyz",
+    "category": "Web3 / Cryptocurrency / Solana ecosystem",
+    "token": "MNZ",
+    "objective": "Grow MoonZee's relevant global audience and customer base.",
+    "marketingObjective": "Increase qualified interest and verified presale purchases.",
+    "secondaryObjectives": [
+      "Brand awareness",
+      "Organic reach",
+      "Website visits",
+      "Community growth",
+      "Legitimate lead generation"
+    ]
+  },
+  "verifiedStatements": [],
+  "projectStatements": [
+    {
+      "statement": "MoonZee describes MNZ as a community-led Web3 project in the Solana ecosystem.",
+      "sourceUrl": "https://moonzee.xyz",
+      "sourceType": "official-project-source",
+      "retrievedAt": "2026-11-30",
+      "confidence": "project-stated"
+    },
+    {
+      "statement": "The official website states a $0.08 USD project price, 30 million total MNZ supply, and a 15 million locked presale allocation.",
+      "sourceUrl": "https://moonzee.xyz",
+      "sourceType": "official-project-source",
+      "retrievedAt": "2026-11-30",
+      "confidence": "project-stated"
+    }
+  ],
+  "unsupportedClaims": [
+    "Token price or market performance must not be presented as guaranteed.",
+    "Presale progress must come from the authorized presale service.",
+    "Listings, partnerships, audits, returns and allocations require independent verification."
+  ],
+  "sources": [
+    {
+      "title": "Official MoonZee website",
+      "url": "https://moonzee.xyz",
+      "type": "official-project-source"
+    },
+    {
+      "title": "MoonZee official X",
+      "url": "https://x.com/MoonzeeOfficial",
+      "type": "official-social-source"
+    },
+    {
+      "title": "MoonZee official Telegram",
+      "url": "https://t.me/moonzeeofficial",
+      "type": "official-social-source"
+    }
+  ],
+  "updatedAt": "2026-11-30T00:00:00.000Z"
+}

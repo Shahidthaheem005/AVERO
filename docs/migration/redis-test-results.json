@@ -1,0 +1,68 @@
+{
+  "base": "http://127.0.0.1:4177",
+  "ranAt": "2026-12-30T09:55:42.140Z",
+  "passed": 12,
+  "failed": 0,
+  "results": [
+    {
+      "name": "Redis mode: GET status 200 from bundled seed when keys absent",
+      "ok": true,
+      "detail": "200 counts={\"research\":1,\"drafts\":1,\"campaigns\":0,\"audit\":7}"
+    },
+    {
+      "name": "Redis mode: GET commands sent to Upstash REST endpoint",
+      "ok": true,
+      "detail": "[[\"GET\",\"avero:phase2:moonzee-profile.json\"],[\"GET\",\"avero:phase2:state.json\"]]"
+    },
+    {
+      "name": "Redis mode: only GET sent before any write (no seed overwrite on read)",
+      "ok": true,
+      "detail": "[\"GET\",\"GET\"]"
+    },
+    {
+      "name": "Redis mode: PUT profile 200",
+      "ok": true,
+      "detail": "200 {\"format\":\"avero-profile\",\"version\":1,\"business\":{\"name\":\"Redis MoonZee\",\"website\":\"https://moonzee.xyz\",\"category\":\"Web"
+    },
+    {
+      "name": "Redis mode: POST draft 200 (provider unavailable still records draft)",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "Redis mode: PATCH draft edit 200",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "Redis mode: PATCH draft approve 200",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "Redis mode: SET commands written for profile and state",
+      "ok": true,
+      "detail": "[\"avero:phase2:moonzee-profile.json\",\"avero:phase2:state.json\",\"avero:phase2:state.json\",\"avero:phase2:state.json\",\"avero:phase2:state.json\"]"
+    },
+    {
+      "name": "Redis mode: stored profile value is JSON with update",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Redis mode: stored state value has draft + audit",
+      "ok": true,
+      "detail": "drafts=2 audit=11"
+    },
+    {
+      "name": "Redis mode: subsequent GET reads updated profile from store (not seed)",
+      "ok": true,
+      "detail": "Redis MoonZee"
+    },
+    {
+      "name": "Redis mode: subsequent GET drafts reads updated state from store",
+      "ok": true,
+      "detail": "2"
+    }
+  ]
+}

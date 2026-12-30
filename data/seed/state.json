@@ -1,0 +1,171 @@
+{
+  "format": "avero-phase2",
+  "version": 1,
+  "profileUpdatedAt": "2026-11-30T00:00:00.000Z",
+  "research": [
+    {
+      "id": "research-46369901-c405-40d5-800f-f0c6853ee92b",
+      "question": "What does MoonZee publicly state, and what claims or organic growth opportunities still need independent evidence?",
+      "createdAt": "2026-11-30T10:27:19.605Z",
+      "sources": [
+        {
+          "title": "https://moonzee.xyz",
+          "url": "https://moonzee.xyz",
+          "retrievedAt": "2026-11-30T10:27:16.016Z",
+          "status": "failed",
+          "error": "fetch failed"
+        }
+      ],
+      "evidenceNote": "A successful page retrieval confirms the page was accessible at the recorded time. It does not independently verify claims made by that page.",
+      "searchError": "The operation was aborted due to timeout",
+      "status": "no-sources",
+      "output": null,
+      "error": "The operation was aborted due to timeout",
+      "provider": {
+        "provider": "ollama",
+        "status": "available",
+        "model": "qwen3:1.7b",
+        "baseUrl": "http://127.0.0.1:11434",
+        "models": [
+          "qwen3:1.7b"
+        ],
+        "externalDataConsentRequired": false
+      }
+    }
+  ],
+  "drafts": [
+    {
+      "id": "draft-0a968de4-2995-4c38-93d2-770bef859083",
+      "platform": "X",
+      "objective": "Educational post explaining how to verify public project information",
+      "audience": "Solana community",
+      "language": "English",
+      "tone": "Clear and cautious",
+      "content": "**?? How to Verify Public Project Information: A Guide for Solana Community**  \n\nIn the rapidly evolving world of Web3 and Solana, it's crucial to verify project information before committing resources or funds. Here's how you can do it safely:\n\n**Hook:**  \n\"Before investing in a new project, always check the facts-especially when it comes to claims about your token, team, or future plans.\"\n\n**Body:**  \nTo ensure transparency and avoid misinformation, follow these steps:  \n\n1. **Check the Website:** Visit [https://moonzee.xyz](https://moonzee.xyz) for official information.  \n2. **Review Project Whitepaper:** Look for a detailed whitepaper that outlines your goals, roadmap, and tokenomics.  \n3. **Follow Official Channels:** Engage with MoonZee's social media accounts and community forums for updates and announcements.  \n4. **Use Third-Party Tools:** Consider tools like [Chainalysis](https://www.chainalysis.com/) or [Etherscan](https://etherscan.io/) to verify transaction data and smart contract details.  \n\n**Note:** While MoonZee provides this information, it is not guaranteed to be accurate or complete. Always do your own research and consult with trusted sources before making any decisions.\n\n#MoonZee #Solana #Web3 #ProjectVerification #Tokenomics #CommunityGrowth #BrandAwareness #WebsiteVisits #VerifiedLeadGeneration\nOwner-reviewed edit.",
+      "status": "approved",
+      "languageStatus": "human-edited",
+      "approved": true,
+      "createdAt": "2026-11-30T10:26:50.910Z",
+      "updatedAt": "2026-11-30T10:26:52.182Z",
+      "error": null,
+      "provider": {
+        "provider": "ollama",
+        "status": "available",
+        "model": "qwen3:1.7b",
+        "baseUrl": "http://127.0.0.1:11434",
+        "models": [
+          "qwen3:1.7b"
+        ],
+        "externalDataConsentRequired": false
+      },
+      "externalActionTaken": false
+    }
+  ],
+  "campaigns": [],
+  "conversations": [
+    {
+      "id": "chat-bd04d2fb-6119-4e45-a618-d9213079c764",
+      "message": "Suggest one safe community education post in one short sentence.",
+      "language": "English",
+      "answer": "MoonZee is a community-led Web3 project in the Solana ecosystem, and educating users about its mission and goals can help build trust and engagement.",
+      "error": null,
+      "languageStatus": "owner-review-required",
+      "createdAt": "2026-11-30T10:24:43.700Z",
+      "provider": {
+        "provider": "ollama",
+        "status": "available",
+        "model": "qwen3:1.7b",
+        "baseUrl": "http://127.0.0.1:11434",
+        "models": [
+          "qwen3:1.7b"
+        ],
+        "externalDataConsentRequired": false
+      },
+      "externalActionTaken": false
+    },
+    {
+      "id": "chat-6f5ad9fe-1e3d-42f2-a44b-3289bc6c24d0",
+      "message": "Suggest one safe community education post in one short sentence.",
+      "language": "Urdu",
+      "answer": "مُنْزِئَهٔ مُنْسوب ایک سولا ن ٹیکنولوجی کے معاقب ہیں، جو اپنی تاریخ و مقاصد کے بارے中 معلومات دلایا جاسکتا ہے۔",
+      "error": null,
+      "languageStatus": "native-review-required",
+      "createdAt": "2026-11-30T10:25:26.564Z",
+      "provider": {
+        "provider": "ollama",
+        "status": "available",
+        "model": "qwen3:1.7b",
+        "baseUrl": "http://127.0.0.1:11434",
+        "models": [
+          "qwen3:1.7b"
+        ],
+        "externalDataConsentRequired": false
+      },
+      "externalActionTaken": false
+    },
+    {
+      "id": "chat-4d035959-d3ca-47ac-93fd-532d067a166b",
+      "message": "Suggest one safe community education post in one short sentence.",
+      "language": "Roman Urdu",
+      "answer": "MoonZee is a community-led Web3 project in the Solana ecosystem, and educating users about its mission and goals can help build trust and engagement.",
+      "error": null,
+      "languageStatus": "native-review-required",
+      "createdAt": "2026-11-30T10:25:53.291Z",
+      "provider": {
+        "provider": "ollama",
+        "status": "available",
+        "model": "qwen3:1.7b",
+        "baseUrl": "http://127.0.0.1:11434",
+        "models": [
+          "qwen3:1.7b"
+        ],
+        "externalDataConsentRequired": false
+      },
+      "externalActionTaken": false
+    }
+  ],
+  "audit": [
+    {
+      "id": "audit-bc67ac1f-45b0-4f97-893e-fd50de0b52f1",
+      "action": "research-created",
+      "timestamp": "2026-11-30T10:27:19.605Z",
+      "externalAction": false
+    },
+    {
+      "id": "audit-d6beaf2d-160d-486a-aca8-602f8163cabf",
+      "action": "draft-approved",
+      "timestamp": "2026-11-30T10:26:52.182Z",
+      "externalAction": false
+    },
+    {
+      "id": "audit-844dda1d-a217-443b-9ca5-b85089598c4a",
+      "action": "draft-edited",
+      "timestamp": "2026-11-30T10:26:52.159Z",
+      "externalAction": false
+    },
+    {
+      "id": "audit-d9cbcb40-69fa-4fea-9432-4004574f1068",
+      "action": "draft-created",
+      "timestamp": "2026-11-30T10:26:50.910Z",
+      "externalAction": false
+    },
+    {
+      "id": "audit-d640d3a3-a539-4dfd-9e76-9bc896521d17",
+      "action": "assistant-message",
+      "timestamp": "2026-11-30T10:25:53.291Z",
+      "externalAction": false
+    },
+    {
+      "id": "audit-7ca61ad7-2d8f-4711-a278-bc90652aec0d",
+      "action": "assistant-message",
+      "timestamp": "2026-11-30T10:25:26.564Z",
+      "externalAction": false
+    },
+    {
+      "id": "audit-3de2116d-fe11-41ef-8004-7f85ab980d07",
+      "action": "assistant-message",
+      "timestamp": "2026-11-30T10:24:43.700Z",
+      "externalAction": false
+    }
+  ]
+}

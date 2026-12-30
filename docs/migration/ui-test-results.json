@@ -1,0 +1,258 @@
+{
+  "base": "http://127.0.0.1:4180",
+  "ranAt": "2026-12-30T10:03:07.350Z",
+  "passed": 34,
+  "failed": 0,
+  "apiCalls": [
+    {
+      "method": "GET",
+      "url": "/api/phase2/drafts",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "/api/phase2/research",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "/api/phase2/chat",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "/api/phase2/status",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "/api/phase2/drafts",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "/api/phase2/research",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "/api/phase2/status",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "/api/phase2/chat",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "url": "/api/phase2/drafts",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "url": "/api/phase2/chat",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "url": "/api/phase2/research",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "/api/phase2/research",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "/api/phase2/drafts",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "/api/phase2/chat",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "/api/phase2/status",
+      "status": 200
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "requestFailures": [],
+  "results": [
+    {
+      "name": "Page title includes AVERO",
+      "ok": true,
+      "detail": "AVERO · Growth intelligence"
+    },
+    {
+      "name": "15 navigation items rendered",
+      "ok": true,
+      "detail": "15"
+    },
+    {
+      "name": "Initial page is Overview with pulse panel",
+      "ok": true,
+      "detail": "AVERO | / | Overview"
+    },
+    {
+      "name": "Overview shows 340 growth runs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Content studio before search input: Phase 2 state not loaded (no API call)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "Content studio shows empty Phase 2 workbench before load",
+      "ok": true,
+      "detail": "No saved drafts yet. Configure a local model or an owner-approved provider to generate content."
+    },
+    {
+      "name": "Search input triggers status + drafts + research + chat GETs",
+      "ok": true,
+      "detail": "[\"GET /api/phase2/drafts\",\"GET /api/phase2/research\",\"GET /api/phase2/chat\",\"GET /api/phase2/status\"]"
+    },
+    {
+      "name": "Search results open for 'a'",
+      "ok": true,
+      "detail": "5"
+    },
+    {
+      "name": "Search input loses focus after typing (original full re-render quirk)",
+      "ok": true,
+      "detail": "BODY."
+    },
+    {
+      "name": "Content workbench shows seed draft after Phase 2 load",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "name": "Seed draft textarea is editable and populated",
+      "ok": true,
+      "detail": "draft-0a968de4-2995-4c38-93d2-770bef859083 len=1360"
+    },
+    {
+      "name": "Generate draft sends POST /api/phase2/drafts",
+      "ok": true,
+      "detail": "[{\"method\":\"GET\",\"url\":\"/api/phase2/status\",\"status\":200},{\"method\":\"GET\",\"url\":\"/api/phase2/chat\",\"status\":200},{\"method\":\"POST\",\"url\":\"/api/phase2/drafts\",\"status\":200}]"
+    },
+    {
+      "name": "Generated draft records needs-provider state and visible error",
+      "ok": true,
+      "detail": "X · Community education | needs-provider · Not approved · Owner fact review required |  | No Ollama model is installed or selected."
+    },
+    {
+      "name": "Toast shown for draft failure",
+      "ok": true,
+      "detail": "No Ollama model is installed or selected."
+    },
+    {
+      "name": "Assistant shows sent message and provider error",
+      "ok": true,
+      "detail": "engagement. |  | Translation quality not independently checked. Review with a fluent speaker. | YOU · ENGLISH |  | Hello from the E2E check |  | AVERO · PROVIDER UNAVAILABLE |  | No Ollama model is installed or selected."
+    },
+    {
+      "name": "Assistant input cleared after send (original re-render behaviour)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Research report shows submitted question and status",
+      "ok": true,
+      "detail": "E2E: how should MoonZee verify community claims? | 12/30/2026, 3:02:11 PM · needs-provider |  | A successful page retrieval confirms the page was accessible at the recorded time. It does not independently verify claims made by that page. |  | No Ollama model i"
+    },
+    {
+      "name": "Research input cleared after run (original re-render behaviour)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Clicking search result navigates to Growth center",
+      "ok": true,
+      "detail": "AVERO | / | Growth center"
+    },
+    {
+      "name": "Navigation clears search and closes results",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Notification popover opens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Mark read removes indicator and shows toast",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Header business menu opens with MoonZee option",
+      "ok": true,
+      "detail": "M | MoonZee | Pilot business · demo | A | AVERO workspace | Demo workspace | Business data is illustrative"
+    },
+    {
+      "name": "Overview period switch marks 7 days active",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Overview chart style toggles to bars",
+      "ok": true,
+      "detail": "is-active"
+    },
+    {
+      "name": "Desktop flow produced no console warnings/errors",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "Desktop flow produced no page errors",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "Desktop flow produced no failed requests",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "Mobile viewport hides sidebar off-canvas initially",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile menu opens sidebar overlay",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile nav navigates and closes sidebar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile flow produced no console warnings/errors",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "Mobile flow produced no page errors",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "Mobile flow produced no failed requests",
+      "ok": true,
+      "detail": "[]"
+    }
+  ]
+}

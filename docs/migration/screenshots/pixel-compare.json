@@ -1,0 +1,442 @@
+{
+  "comparedAt": "2026-12-30T10:04:50.951Z",
+  "identical": 25,
+  "total": 40,
+  "report": [
+    {
+      "file": "01-overview-desktop.png",
+      "width": 1440,
+      "height": 1000,
+      "pixels": 0,
+      "total": 1440000,
+      "maxDelta": 0,
+      "bbox": null
+    },
+    {
+      "file": "02-research-desktop.png",
+      "width": 1440,
+      "height": 1000,
+      "pixels": 82,
+      "total": 1440000,
+      "maxDelta": 27,
+      "bbox": [
+        666,
+        35,
+        680,
+        43
+      ]
+    },
+    {
+      "file": "04-viral-desktop.png",
+      "width": 1440,
+      "height": 1000,
+      "pixels": 0,
+      "total": 1440000,
+      "maxDelta": 0,
+      "bbox": null
+    },
+    {
+      "file": "05-content-desktop.png",
+      "width": 1440,
+      "height": 1000,
+      "pixels": 0,
+      "total": 1440000,
+      "maxDelta": 0,
+      "bbox": null
+    },
+    {
+      "file": "06-creative-desktop.png",
+      "width": 1440,
+      "height": 1000,
+      "pixels": 0,
+      "total": 1440000,
+      "maxDelta": 0,
+      "bbox": null
+    },
+    {
+      "file": "07-social-desktop.png",
+      "width": 1440,
+      "height": 1000,
+      "pixels": 51,
+      "total": 1440000,
+      "maxDelta": 14,
+      "bbox": [
+        749,
+        38,
+        759,
+        43
+      ]
+    },
+    {
+      "file": "08-campaigns-desktop.png",
+      "width": 1440,
+      "height": 1000,
+      "pixels": 0,
+      "total": 1440000,
+      "maxDelta": 0,
+      "bbox": null
+    },
+    {
+      "file": "09-seo-desktop.png",
+      "width": 1440,
+      "height": 1000,
+      "pixels": 34,
+      "total": 1440000,
+      "maxDelta": 27,
+      "bbox": [
+        715,
+        35,
+        720,
+        43
+      ]
+    },
+    {
+      "file": "10-growth-desktop.png",
+      "width": 1440,
+      "height": 1000,
+      "pixels": 0,
+      "total": 1440000,
+      "maxDelta": 0,
+      "bbox": null
+    },
+    {
+      "file": "11-analytics-desktop.png",
+      "width": 1440,
+      "height": 1000,
+      "pixels": 26,
+      "total": 1440000,
+      "maxDelta": 28,
+      "bbox": [
+        768,
+        38,
+        773,
+        43
+      ]
+    },
+    {
+      "file": "12-leads-desktop.png",
+      "width": 1440,
+      "height": 1000,
+      "pixels": 98,
+      "total": 1440000,
+      "maxDelta": 27,
+      "bbox": [
+        705,
+        35,
+        749,
+        43
+      ]
+    },
+    {
+      "file": "13-presale-desktop.png",
+      "width": 1440,
+      "height": 1000,
+      "pixels": 0,
+      "total": 1440000,
+      "maxDelta": 0,
+      "bbox": null
+    },
+    {
+      "file": "14-assistant-desktop.png",
+      "width": 1440,
+      "height": 1000,
+      "pixels": 0,
+      "total": 1440000,
+      "maxDelta": 0,
+      "bbox": null
+    },
+    {
+      "file": "15-activity-desktop.png",
+      "width": 1440,
+      "height": 1000,
+      "pixels": 0,
+      "total": 1440000,
+      "maxDelta": 0,
+      "bbox": null
+    },
+    {
+      "file": "16-settings-desktop.png",
+      "width": 1440,
+      "height": 1000,
+      "pixels": 0,
+      "total": 1440000,
+      "maxDelta": 0,
+      "bbox": null
+    },
+    {
+      "file": "interaction-business-menu.png",
+      "width": 1440,
+      "height": 1000,
+      "pixels": 0,
+      "total": 1440000,
+      "maxDelta": 0,
+      "bbox": null
+    },
+    {
+      "file": "interaction-filter-demo.png",
+      "width": 1440,
+      "height": 1000,
+      "pixels": 0,
+      "total": 1440000,
+      "maxDelta": 0,
+      "bbox": null
+    },
+    {
+      "file": "interaction-filter-menu.png",
+      "width": 1440,
+      "height": 1000,
+      "pixels": 0,
+      "total": 1440000,
+      "maxDelta": 0,
+      "bbox": null
+    },
+    {
+      "file": "interaction-notifications-read.png",
+      "width": 1440,
+      "height": 1000,
+      "pixels": 0,
+      "total": 1440000,
+      "maxDelta": 0,
+      "bbox": null
+    },
+    {
+      "file": "interaction-notifications.png",
+      "width": 1440,
+      "height": 1000,
+      "pixels": 0,
+      "total": 1440000,
+      "maxDelta": 0,
+      "bbox": null
+    },
+    {
+      "file": "interaction-overview-30days.png",
+      "width": 1440,
+      "height": 1000,
+      "pixels": 3,
+      "total": 1440000,
+      "maxDelta": 1,
+      "bbox": [
+        360,
+        833,
+        360,
+        919
+      ]
+    },
+    {
+      "file": "interaction-overview-7days.png",
+      "width": 1440,
+      "height": 1000,
+      "pixels": 105,
+      "total": 1440000,
+      "maxDelta": 64,
+      "bbox": [
+        523,
+        249,
+        707,
+        265
+      ]
+    },
+    {
+      "file": "interaction-overview-approved.png",
+      "width": 1440,
+      "height": 1000,
+      "pixels": 0,
+      "total": 1440000,
+      "maxDelta": 0,
+      "bbox": null
+    },
+    {
+      "file": "interaction-overview-bars.png",
+      "width": 1440,
+      "height": 1000,
+      "pixels": 0,
+      "total": 1440000,
+      "maxDelta": 0,
+      "bbox": null
+    },
+    {
+      "file": "interaction-overview-paused.png",
+      "width": 1440,
+      "height": 1000,
+      "pixels": 3,
+      "total": 1440000,
+      "maxDelta": 1,
+      "bbox": [
+        360,
+        833,
+        360,
+        919
+      ]
+    },
+    {
+      "file": "interaction-presale-saved.png",
+      "width": 1440,
+      "height": 1000,
+      "pixels": 0,
+      "total": 1440000,
+      "maxDelta": 0,
+      "bbox": null
+    },
+    {
+      "file": "interaction-search-open.png",
+      "width": 1440,
+      "height": 1000,
+      "pixels": 5,
+      "total": 1440000,
+      "maxDelta": 1,
+      "bbox": [
+        23,
+        39,
+        360,
+        962
+      ]
+    },
+    {
+      "file": "interaction-sidebar-collapsed.png",
+      "width": 1440,
+      "height": 1000,
+      "pixels": 0,
+      "total": 1440000,
+      "maxDelta": 0,
+      "bbox": null
+    },
+    {
+      "file": "interaction-tab-recent.png",
+      "width": 1440,
+      "height": 1000,
+      "pixels": 0,
+      "total": 1440000,
+      "maxDelta": 0,
+      "bbox": null
+    },
+    {
+      "file": "loaded-assistant-workbench.png",
+      "width": 1440,
+      "height": 1000,
+      "pixels": 580,
+      "total": 1440000,
+      "maxDelta": 53,
+      "bbox": [
+        81,
+        126,
+        413,
+        523
+      ]
+    },
+    {
+      "file": "loaded-content-workbench.png",
+      "width": 1440,
+      "height": 1000,
+      "pixels": 664,
+      "total": 1440000,
+      "maxDelta": 64,
+      "bbox": [
+        81,
+        126,
+        1217,
+        415
+      ]
+    },
+    {
+      "file": "loaded-research-workbench.png",
+      "width": 1440,
+      "height": 1000,
+      "pixels": 691,
+      "total": 1440000,
+      "maxDelta": 46,
+      "bbox": [
+        81,
+        35,
+        1263,
+        457
+      ]
+    },
+    {
+      "file": "mobile-assistant.png",
+      "width": 390,
+      "height": 844,
+      "pixels": 0,
+      "total": 329160,
+      "maxDelta": 0,
+      "bbox": null
+    },
+    {
+      "file": "mobile-content.png",
+      "width": 390,
+      "height": 844,
+      "pixels": 0,
+      "total": 329160,
+      "maxDelta": 0,
+      "bbox": null
+    },
+    {
+      "file": "mobile-overview.png",
+      "width": 390,
+      "height": 844,
+      "pixels": 4,
+      "total": 329160,
+      "maxDelta": 3,
+      "bbox": [
+        308,
+        460,
+        309,
+        461
+      ]
+    },
+    {
+      "file": "mobile-presale.png",
+      "width": 390,
+      "height": 844,
+      "pixels": 0,
+      "total": 329160,
+      "maxDelta": 0,
+      "bbox": null
+    },
+    {
+      "file": "mobile-sidebar-open.png",
+      "width": 390,
+      "height": 844,
+      "pixels": 2046,
+      "total": 329160,
+      "maxDelta": 3,
+      "bbox": [
+        6,
+        98,
+        387,
+        816
+      ]
+    },
+    {
+      "file": "research-workbench.png",
+      "width": 1440,
+      "height": 1000,
+      "pixels": 82,
+      "total": 1440000,
+      "maxDelta": 27,
+      "bbox": [
+        666,
+        35,
+        680,
+        43
+      ]
+    },
+    {
+      "file": "workbench-assistant.png",
+      "width": 1440,
+      "height": 1000,
+      "pixels": 0,
+      "total": 1440000,
+      "maxDelta": 0,
+      "bbox": null
+    },
+    {
+      "file": "workbench-content.png",
+      "width": 1440,
+      "height": 1000,
+      "pixels": 0,
+      "total": 1440000,
+      "maxDelta": 0,
+      "bbox": null
+    }
+  ]
+}

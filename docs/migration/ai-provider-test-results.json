@@ -1,0 +1,89 @@
+{
+  "approvedBase": "http://127.0.0.1:4178",
+  "unapprovedBase": "http://127.0.0.1:4179",
+  "ranAt": "2026-12-30T09:57:38.191Z",
+  "passed": 16,
+  "failed": 0,
+  "results": [
+    {
+      "name": "Unapproved external AI reports approval-required",
+      "ok": true,
+      "detail": "{\"provider\":\"openai-compatible\",\"status\":\"approval-required\",\"model\":\"mock-model\",\"baseUrl\":\"configured securely on server\",\"externalDataConsentRequired\":true}"
+    },
+    {
+      "name": "Unapproved chat stores consent error, no answer",
+      "ok": true,
+      "detail": "200 An external AI provider is configured but requires explicit owner approval before any data is sent."
+    },
+    {
+      "name": "Unapproved chat made zero external provider calls",
+      "ok": true,
+      "detail": "0 new calls"
+    },
+    {
+      "name": "Approved external AI reports configured",
+      "ok": true,
+      "detail": "{\"provider\":\"openai-compatible\",\"status\":\"configured\",\"model\":\"mock-model\",\"baseUrl\":\"configured securely on server\",\"externalDataConsentRequired\":true}"
+    },
+    {
+      "name": "Status hides API key/base URL",
+      "ok": true,
+      "detail": "secret not echoed"
+    },
+    {
+      "name": "Chat English via provider -> answer saved",
+      "ok": true,
+      "detail": "200 answer=\"Mock assistant answer about MoonZee growth.\" status=owner-review-required err=null"
+    },
+    {
+      "name": "Chat Urdu via provider -> Urdu script accepted for review",
+      "ok": true,
+      "detail": "200 native-review-required \"یہ ایک مختصر اور معلوماتی جواب ہے۔\""
+    },
+    {
+      "name": "Chat Roman Urdu via provider -> Latin script accepted for review",
+      "ok": true,
+      "detail": "200 native-review-required"
+    },
+    {
+      "name": "Draft via provider -> status draft with content",
+      "ok": true,
+      "detail": "200 status=draft content=\"Mock generated draft: verify project facts before \""
+    },
+    {
+      "name": "Draft with generated content can be approved",
+      "ok": true,
+      "detail": "200 {\"id\":\"draft-f1d56d7d-b693-4179-b4dd-fa82ece74131\",\"platform\":\"Instagram\",\"objective\":\"Community edu"
+    },
+    {
+      "name": "Draft Urdu mismatch is rejected (no usable content)",
+      "ok": true,
+      "detail": "200 status=generation-failed lang=language-mismatch err=The local model did not produce Urdu as requested. No content was saved as a usable draft."
+    },
+    {
+      "name": "Research via provider + retrieved source -> generated report",
+      "ok": true,
+      "detail": "200 status=generated sources=retrieved err=null"
+    },
+    {
+      "name": "Provider called once for each approved chat/draft/research request",
+      "ok": true,
+      "detail": "6 new calls"
+    },
+    {
+      "name": "Provider requests use Bearer API key and configured model",
+      "ok": true,
+      "detail": "{\"at\":\"2026-12-30T09:57:36.951Z\",\"method\":\"POST\",\"url\":\"/v1/chat/completions\",\"auth\":\"Bearer [redacted-test-key]\",\"model\":\"mock-model\",\"system\":\"You are AVERO's MoonZee growth assistant. Respond only in English. Reply in no more than two short sentences. Use this business context (project statements are \",\"user\":\"User: Suggest one safe community education post in one short sentence.\\nAssistant: MoonZee is a community-led Web3 project in the Solana ecosystem, and educating users about its mission and goals can help build trust and \"}"
+    },
+    {
+      "name": "Research prompt carries retrieved source evidence (untrusted) and business context",
+      "ok": true,
+      "detail": "Question: What verification guidance should the MoonZee community read?\n\nMoonZee business context (project-provided; not independently verified):\n{\"business\":{\""
+    },
+    {
+      "name": "Draft prompt carries platform/objective/audience/tone",
+      "ok": true,
+      "detail": "Create a concise Instagram draft for MoonZee.\nObjective: Community education\nAudience: Web3 community\nLanguage: English\nTone: Clear\nFormat: Write an Instagram c"
+    }
+  ]
+}
