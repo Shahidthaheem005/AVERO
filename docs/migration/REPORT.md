@@ -11,7 +11,7 @@ Target domain (prepared, not deployed): `https://avero.sperialhq.com`
 
 **Complete and verified locally.** The full platform — UI shell, theme, 15 modules, Phase 2 workbenches, APIs and business logic — has been migrated to Next.js 16.5.3 (App Router), React 19.3.1 and TypeScript on Node runtime route handlers. Lint, typecheck, production build, screenshot parity, API tests, storage-mode tests, AI-provider tests and browser E2E all pass. Nothing was committed or pushed to another project and the original source directory was not modified.
 
-Not done by design/scope: Vercel deployment, domain/DNS attachment, and configuring a real external AI provider or paid service. GitHub commit/push is the final step of this migration; the pushed commit ID is reported in the final hand-off message.
+Not done by design/scope: Vercel deployment, domain/DNS attachment, and configuring a real external AI provider or paid service. GitHub push succeeded: migration commit `e5f8d3c93c33af4621c2b16af5fcad1bb527c4d9` was pushed to `origin/main` (`git ls-remote origin refs/heads/main` matches; no force-push). A follow-up docs-only commit updates this report with the push/commit record.
 
 ## 2. What was migrated
 
@@ -201,6 +201,7 @@ Playwright + system Chrome against a temp-data production server:
 ## 7. Repository and deployment readiness
 
 - Remote: `origin https://github.com/Shahidthaheem005/AVERO.git`, branch `main`; no force-push used.
+- Migration commit: `e5f8d3c93c33af4621c2b16af5fcad1bb527c4d9` (`Migrate AVERO platform to Next.js 16 with verified parity and tests`), pushed to `origin/main` and verified with `git ls-remote origin refs/heads/main`; local `main` and `origin/main` match with 0 ahead / 0 behind after fetch.
 - Committed: application source, config, `public/`, `data/seed/`, `README.md`, `.env.example`, `.gitignore`, `docs/migration/` (screenshots, diff images, test result JSON, report).
 - Excluded by `.gitignore`: `node_modules/`, `.next/`, `next-env.d.ts`, `*.tsbuildinfo`, `.env*` except `.env.example`, `data/phase2/` runtime store, `.vercel/`, logs/OS files.
 - Vercel readiness: code/build/config compatible; `NEXT_PUBLIC_SITE_URL` defaults to `https://avero.sperialhq.com`; `vercel.json` not required. Needs Upstash Redis/KV env for durable storage and either no AI or an approved external provider.
@@ -210,7 +211,7 @@ Playwright + system Chrome against a temp-data production server:
 1. **Vercel deployment not performed** (explicitly out of scope for this migration) — no Vercel project, environment variables, build hook or domain attachment for `avero.sperialhq.com` exists yet.
 2. **Durable Vercel storage dependency** — Upstash Redis (or Vercel KV) credentials must be configured in Vercel; otherwise the app falls back to ephemeral `/tmp` and data is lost across cold starts/instances. Local `file` storage requires a persistent disk if self-hosted.
 3. **AI provider** — no local Ollama is running in this environment and no external provider/key/owner approval was supplied. The UI and APIs work and record `needs-provider` errors; real generation on Vercel requires an approved OpenAI-compatible provider (or Ollama on a self-hosted/persistent server). No paid service was configured.
-4. **GitHub authentication** — the push step depends on credentials available on this machine; `/api/phase2` and all local verification completed before push. (Final hand-off confirms push result and commit ID.)
+4. **GitHub push** - completed; migration commit `e5f8d3c93c33af4621c2b16af5fcad1bb527c4d9` is on `origin/main` and verified via `git ls-remote`. No blocker remains here.
 5. **Residual pixel differences** — 15/40 screenshot pairs have subpixel antialiasing differences only (details in section 5); there are no functional or layout discrepancies.
 6. **External network dependency for research search** — public web search and source retrieval rely on DuckDuckGo HTML and target sites being reachable; failures are recorded per source without failing the request, as in the original.
 
