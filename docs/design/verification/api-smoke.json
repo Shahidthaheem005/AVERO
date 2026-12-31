@@ -1,0 +1,58 @@
+{
+  "base": "http://127.0.0.1:4180",
+  "ranAt": "2026-12-31T05:49:33.555Z",
+  "passed": 10,
+  "failed": 0,
+  "results": [
+    {
+      "name": "GET /api/phase2/status 200 + no-store + shape",
+      "ok": true,
+      "detail": "counts={\"research\":1,\"drafts\":1,\"campaigns\":0,\"audit\":7} provider=ollama"
+    },
+    {
+      "name": "GET /api/phase2/profile 200 + no-store + MoonZee pilot profile",
+      "ok": true,
+      "detail": "avero-profile v1 MoonZee"
+    },
+    {
+      "name": "GET /api/phase2/research 200 + seeded reports[]",
+      "ok": true,
+      "detail": "reports=1"
+    },
+    {
+      "name": "GET /api/phase2/chat 200 + seeded conversations[]",
+      "ok": true,
+      "detail": "conversations=3"
+    },
+    {
+      "name": "GET /api/phase2/drafts 200 + seeded drafts[]",
+      "ok": true,
+      "detail": "drafts=1"
+    },
+    {
+      "name": "POST /api/phase2/drafts invalid body rejected (400, no mutation)",
+      "ok": true,
+      "detail": "status=400"
+    },
+    {
+      "name": "PATCH /api/phase2/drafts/[id] unknown id → 404 (no mutation)",
+      "ok": true,
+      "detail": "status=404"
+    },
+    {
+      "name": "GET /api/phase2/drafts/[id] not exposed (405, PATCH-only route)",
+      "ok": true,
+      "detail": "status=405"
+    },
+    {
+      "name": "POST /api/phase2/chat invalid body rejected (400/422)",
+      "ok": true,
+      "detail": "status=400"
+    },
+    {
+      "name": "POST /api/phase2/research invalid body rejected (400/422)",
+      "ok": true,
+      "detail": "status=400"
+    }
+  ]
+}

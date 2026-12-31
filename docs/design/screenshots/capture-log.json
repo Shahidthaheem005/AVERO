@@ -1,0 +1,172 @@
+{
+  "base": "http://127.0.0.1:4180",
+  "capturedAt": "2026-12-31T05:48:32.077Z",
+  "viewports": {
+    "desktop": "1440x900",
+    "mobile": "390x844"
+  },
+  "shots": [
+    {
+      "viewport": "desktop",
+      "route": "/",
+      "file": "docs/design/screenshots/desktop/home.png",
+      "w": 1440,
+      "sw": 1440,
+      "h": 9503,
+      "errors": []
+    },
+    {
+      "viewport": "desktop",
+      "route": "/growth",
+      "file": "docs/design/screenshots/desktop/growth.png",
+      "w": 1440,
+      "sw": 1440,
+      "h": 6529,
+      "errors": []
+    },
+    {
+      "viewport": "desktop",
+      "route": "/pricing",
+      "file": "docs/design/screenshots/desktop/pricing.png",
+      "w": 1440,
+      "sw": 1440,
+      "h": 4793,
+      "errors": []
+    },
+    {
+      "viewport": "desktop",
+      "route": "/about",
+      "file": "docs/design/screenshots/desktop/about.png",
+      "w": 1440,
+      "sw": 1440,
+      "h": 6721,
+      "errors": []
+    },
+    {
+      "viewport": "desktop",
+      "route": "/login",
+      "file": "docs/design/screenshots/desktop/login.png",
+      "w": 1440,
+      "sw": 1440,
+      "h": 1339,
+      "errors": []
+    },
+    {
+      "viewport": "desktop",
+      "route": "/register",
+      "file": "docs/design/screenshots/desktop/register.png",
+      "w": 1440,
+      "sw": 1440,
+      "h": 1393,
+      "errors": []
+    },
+    {
+      "viewport": "desktop",
+      "route": "/terms",
+      "file": "docs/design/screenshots/desktop/terms.png",
+      "w": 1440,
+      "sw": 1440,
+      "h": 1354,
+      "errors": []
+    },
+    {
+      "viewport": "desktop",
+      "route": "/privacy",
+      "file": "docs/design/screenshots/desktop/privacy.png",
+      "w": 1440,
+      "sw": 1440,
+      "h": 1378,
+      "errors": []
+    },
+    {
+      "viewport": "desktop",
+      "route": "/workspace",
+      "file": "docs/design/screenshots/desktop/workspace.png",
+      "w": 1440,
+      "sw": 1440,
+      "h": 900,
+      "errors": []
+    },
+    {
+      "viewport": "mobile",
+      "route": "/",
+      "file": "docs/design/screenshots/mobile/home.png",
+      "w": 390,
+      "sw": 390,
+      "h": 15785,
+      "errors": []
+    },
+    {
+      "viewport": "mobile",
+      "route": "/growth",
+      "file": "docs/design/screenshots/mobile/growth.png",
+      "w": 390,
+      "sw": 390,
+      "h": 12366,
+      "errors": []
+    },
+    {
+      "viewport": "mobile",
+      "route": "/pricing",
+      "file": "docs/design/screenshots/mobile/pricing.png",
+      "w": 390,
+      "sw": 390,
+      "h": 6373,
+      "errors": []
+    },
+    {
+      "viewport": "mobile",
+      "route": "/about",
+      "file": "docs/design/screenshots/mobile/about.png",
+      "w": 390,
+      "sw": 390,
+      "h": 10837,
+      "errors": []
+    },
+    {
+      "viewport": "mobile",
+      "route": "/login",
+      "file": "docs/design/screenshots/mobile/login.png",
+      "w": 390,
+      "sw": 390,
+      "h": 2043,
+      "errors": []
+    },
+    {
+      "viewport": "mobile",
+      "route": "/register",
+      "file": "docs/design/screenshots/mobile/register.png",
+      "w": 390,
+      "sw": 390,
+      "h": 2240,
+      "errors": []
+    },
+    {
+      "viewport": "mobile",
+      "route": "/terms",
+      "file": "docs/design/screenshots/mobile/terms.png",
+      "w": 390,
+      "sw": 390,
+      "h": 2045,
+      "errors": []
+    },
+    {
+      "viewport": "mobile",
+      "route": "/privacy",
+      "file": "docs/design/screenshots/mobile/privacy.png",
+      "w": 390,
+      "sw": 390,
+      "h": 2113,
+      "errors": []
+    },
+    {
+      "viewport": "mobile",
+      "route": "/workspace",
+      "file": "docs/design/screenshots/mobile/workspace.png",
+      "w": 390,
+      "sw": 390,
+      "h": 844,
+      "errors": []
+    }
+  ]
+}

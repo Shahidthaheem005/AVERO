@@ -1,0 +1,764 @@
+{
+  "base": "http://127.0.0.1:4180",
+  "ranAt": "2026-12-31T05:40:51.212Z",
+  "passed": 151,
+  "failed": 0,
+  "results": [
+    {
+      "name": "Home h1 has exact tagline",
+      "ok": true,
+      "detail": "Intelligence That Drives Growth."
+    },
+    {
+      "name": "Home hero description exact",
+      "ok": true,
+      "detail": "AVERO brings research, market intelligence, organic growth strategy and business automation together in one intelligent platform."
+    },
+    {
+      "name": "Home: 8 Growth Intelligence cards",
+      "ok": true,
+      "detail": "8"
+    },
+    {
+      "name": "Home: 6 workflow steps",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "name": "Workflow order Research→Optimize",
+      "ok": true,
+      "detail": "Research>Analyze>Strategize>Execute>Measure>Optimize"
+    },
+    {
+      "name": "Workflow steps carry availability labels",
+      "ok": true,
+      "detail": "In workspace today | In development | On the roadmap | In development | In workspace today | On the roadmap"
+    },
+    {
+      "name": "Home: 6 opportunity cards",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "name": "Home: disclaimer no guarantees",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Home: authentic preview image present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Home: preview image loaded (1480x960 real capture)",
+      "ok": true,
+      "detail": "1480x960 /assets/site/dashboard-preview.png"
+    },
+    {
+      "name": "Home: hero CTA links",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Home: final CTA has Get Started (/register) + Explore Growth (/growth)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Home: capabilities bento cards >= 5",
+      "ok": true,
+      "detail": "5"
+    },
+    {
+      "name": "Home: AI workflow concept cards >= 3",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "Home: nav link count 4",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Home: footer legal links tagged Pending",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Home: footer workspace link tagged Prototype",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Navbar adds is-scrolled after scroll",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Navbar removes is-scrolled at top",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Preview CTA opens preserved workspace",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Nav active on home",
+      "ok": true,
+      "detail": "Home"
+    },
+    {
+      "name": "Nav home aria-current=page",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Nav → All Growth Solutions: route /growth",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Nav → All Growth Solutions: heading rendered",
+      "ok": true,
+      "detail": "Every capability growth demands, in one intelligence layer."
+    },
+    {
+      "name": "Nav → All Growth Solutions: active indicator",
+      "ok": true,
+      "detail": "All Growth Solutions"
+    },
+    {
+      "name": "Nav → All Growth Solutions: scroll reset to top",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "Nav → Pricing: route /pricing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Nav → Pricing: heading rendered",
+      "ok": true,
+      "detail": "Simple plans, still taking shape."
+    },
+    {
+      "name": "Nav → Pricing: active indicator",
+      "ok": true,
+      "detail": "Pricing"
+    },
+    {
+      "name": "Nav → Pricing: scroll reset to top",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "Nav → About Us: route /about",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Nav → About Us: heading rendered",
+      "ok": true,
+      "detail": "Intelligence, with intention."
+    },
+    {
+      "name": "Nav → About Us: active indicator",
+      "ok": true,
+      "detail": "About Us"
+    },
+    {
+      "name": "Nav → About Us: scroll reset to top",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "Nav → Home: route /",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Nav → Home: heading rendered",
+      "ok": true,
+      "detail": "Intelligence That Drives Growth."
+    },
+    {
+      "name": "Nav → Home: active indicator",
+      "ok": true,
+      "detail": "Home"
+    },
+    {
+      "name": "Nav → Home: scroll reset to top",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "Nav tour used client-side transitions (single document load)",
+      "ok": true,
+      "detail": "navigation entries=1"
+    },
+    {
+      "name": "Logo click returns to home",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/growth nav active = All Growth Solutions",
+      "ok": true,
+      "detail": "All Growth Solutions"
+    },
+    {
+      "name": "/growth has shared footer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/pricing nav active = Pricing",
+      "ok": true,
+      "detail": "Pricing"
+    },
+    {
+      "name": "/pricing has shared footer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/about nav active = About Us",
+      "ok": true,
+      "detail": "About Us"
+    },
+    {
+      "name": "/about has shared footer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/login has nav + footer and no primary active",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/register has nav + footer and no primary active",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/terms has nav + footer and no primary active",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/privacy has nav + footer and no primary active",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile: desktop links hidden",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile: login link hidden in bar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile: toggle visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile: menu closed initially",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile: menu opens + aria-expanded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile: body scroll locked while open",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile: menu has 4 links + 2 actions",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile: Escape closes menu + restores scroll",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile: menu link navigates and closes sheet",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile: scroll lock released after navigation",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile: active state follows route (Pricing, index 03)",
+      "ok": true,
+      "detail": "03Pricing"
+    },
+    {
+      "name": "Mobile: Get Started in sheet goes to /register",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "768: toggle visible, desktop links hidden",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1440: toggle hidden, desktop links visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Growth: 7 categories",
+      "ok": true,
+      "detail": "7"
+    },
+    {
+      "name": "Growth: 36 capabilities",
+      "ok": true,
+      "detail": "36"
+    },
+    {
+      "name": "Growth: per-category counts 6/6/5/5/5/5/4",
+      "ok": true,
+      "detail": "6,6,5,5,5,5,4"
+    },
+    {
+      "name": "Growth: only workspace/development/roadmap statuses",
+      "ok": true,
+      "detail": "workspace,roadmap"
+    },
+    {
+      "name": "Growth: 14 in workspace / 22 on roadmap labelled",
+      "ok": true,
+      "detail": "workspace=14 roadmap=22"
+    },
+    {
+      "name": "Growth: category 06 status note rendered",
+      "ok": true,
+      "detail": "Every capability in this category is planned. No AI agents are running or taking actions in the current prototype."
+    },
+    {
+      "name": "Growth: no-guarantee notice rendered",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Growth: legend lists the 2 states used on the page",
+      "ok": true,
+      "detail": "In workspace today | On the roadmap"
+    },
+    {
+      "name": "Growth: category nav has 7 anchors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Growth: default active nav is category 01",
+      "ok": true,
+      "detail": "Research & Intelligence"
+    },
+    {
+      "name": "Growth: anchor click sets hash",
+      "ok": true,
+      "detail": "#autonomous-intelligence"
+    },
+    {
+      "name": "Growth: scroll-spy active updates to clicked category",
+      "ok": true,
+      "detail": "Autonomous Intelligence"
+    },
+    {
+      "name": "Growth: target section not hidden behind sticky headers",
+      "ok": true,
+      "detail": "top=158"
+    },
+    {
+      "name": "Growth: last anchor active",
+      "ok": true,
+      "detail": "Analytics & Reporting"
+    },
+    {
+      "name": "Growth: nav track stays inside viewport",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Pricing: 3 plan cards",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Pricing: plan names Free / Pro / Business",
+      "ok": true,
+      "detail": "Free,Pro,Business"
+    },
+    {
+      "name": "Pricing: prices are 0 / XX / XX placeholders",
+      "ok": true,
+      "detail": "0,XX,XX"
+    },
+    {
+      "name": "Pricing: all cards show Placeholder tag",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Pricing: featured card is Pro",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Pricing: monthly default",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Pricing: yearly toggle state + aria-pressed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Pricing: yearly notes update (Pro/Business billed yearly)",
+      "ok": true,
+      "detail": "Free tier proposed · yearly billing not applicable | Billed yearly · annual total $XXX placeholder | Billed yearly · annual total $XXX placeholder"
+    },
+    {
+      "name": "Pricing: Pro period appends billed yearly",
+      "ok": true,
+      "detail": "/ month, billed yearly"
+    },
+    {
+      "name": "Pricing: prices unchanged on toggle (design-only)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Pricing: no checkout/payment controls exist",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Pricing: monthly restores",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Pricing: plan CTAs all point to /register",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Pricing: comparison table has 4 groups + 15 feature rows",
+      "ok": true,
+      "detail": "groups=4 features=15"
+    },
+    {
+      "name": "Pricing: table has 3 plan columns",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Pricing: 8 FAQs",
+      "ok": true,
+      "detail": "8"
+    },
+    {
+      "name": "Pricing: FAQ opens via details",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Pricing: footnote states placeholders only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Pricing: Pro CTA goes to /register",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Pricing 390: scroll hint visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Pricing 390: table wraps inside scroll container (no page overflow)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/login: form method=post and no action",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/login: submit label-able + status slot",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/login: password masked by default",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/login: show/hide toggle works",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/login: password masked again",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/login: remember-me checkbox present + label",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/login: for the \"welcome back\" heading",
+      "ok": true,
+      "detail": "Welcome back"
+    },
+    {
+      "name": "/login: register link present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/login: back-to-home link present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/login: submit shows design-preview notice",
+      "ok": true,
+      "detail": "Authentication isn’t connected yet. This is a design preview — no credentials were sent or stored."
+    },
+    {
+      "name": "/login: submit did not navigate",
+      "ok": true,
+      "detail": "/login"
+    },
+    {
+      "name": "/login: submit made zero network requests",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/login: submit stored nothing in browser storage",
+      "ok": true,
+      "detail": "{\"local\":0,\"session\":0,\"cookie\":\"\"}"
+    },
+    {
+      "name": "/login: Google button shows notice only",
+      "ok": true,
+      "detail": "Google sign-in isn’t connected yet. This is a design preview — nothing was shared."
+    },
+    {
+      "name": "/login: GitHub button shows notice only",
+      "ok": true,
+      "detail": "GitHub sign-in isn’t connected yet. This is a design preview — nothing was shared."
+    },
+    {
+      "name": "/login: social clicks made zero network requests",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/login: for the reset link shows notice only",
+      "ok": true,
+      "detail": "Password recovery isn’t available yet. No reset email was sent."
+    },
+    {
+      "name": "/login: forgot-password made zero network requests",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/login: still on page after all interactions",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/register: form method=post and no action",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/register: submit label-able + status slot",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/register: password masked by default",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/register: show password toggles to text",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/register: hide password toggles back",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/register: terms + privacy links present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/register: login link present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/register: submit shows design-preview notice",
+      "ok": true,
+      "detail": "Registration isn’t connected yet. This is a design preview — no account was created and no credentials were sent or stored."
+    },
+    {
+      "name": "/register: submit did not navigate",
+      "ok": true,
+      "detail": "/register"
+    },
+    {
+      "name": "/register: submit made zero network requests",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/register: submit stored nothing in browser storage",
+      "ok": true,
+      "detail": "{\"local\":0,\"session\":0,\"cookie\":\"\"}"
+    },
+    {
+      "name": "/register: Google button shows notice only",
+      "ok": true,
+      "detail": "Google sign-in isn’t connected yet. This is a design preview — nothing was shared."
+    },
+    {
+      "name": "/register: GitHub button shows notice only",
+      "ok": true,
+      "detail": "GitHub sign-in isn’t connected yet. This is a design preview — nothing was shared."
+    },
+    {
+      "name": "/register: social clicks made zero network requests",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/register: still on page after all interactions",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Register 390: 4 labeled inputs rendered",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Register 390: inputs fit glass panel",
+      "ok": true,
+      "detail": "318,318,318,318"
+    },
+    {
+      "name": "Register 390: panel brand block visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Terms: h1 + pending pill",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Terms: 'In preparation' placeholder + pending badge",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Terms: explicitly says not published / no legal terms in effect",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Privacy: h1 + pending pill",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Privacy: 'In preparation' placeholder",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "About: Mission + Vision + Growth philosophy + Technology sections",
+      "ok": true,
+      "detail": "at a glance | introduction | mission | vision | growth philosophy | technology | current prototype foundations | organic growth approach | future development direction"
+    },
+    {
+      "name": "About: MoonZee described as initial pilot only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "About: no fabricated stats/customers/testimonials",
+      "ok": true,
+      "detail": "pattern absent"
+    },
+    {
+      "name": "About: 6 growth philosophy cards",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "name": "About: 5-step organic approach",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "About: 6 roadmap direction cards + disclaimer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "About: autonomous vision status note present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "About: vision badge text visible on dark panel",
+      "ok": true,
+      "detail": "rgb(213, 245, 138)"
+    },
+    {
+      "name": "All flows: zero console/page errors across opened pages",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "errors": []
+}

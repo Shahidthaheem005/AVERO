@@ -2,7 +2,7 @@
 
 Production-ready **Next.js 16 (App Router) + React 19 + TypeScript** migration of the AVERO / MoonZee growth workspace (originally a vanilla JS SPA served by a single Node `server.mjs`).
 
-The public look, Liquid Glass styling, animations, responsive layout, 15 modules, Phase 2 workbenches and the `/api/phase2/*` backend behaviour are preserved from the original platform. See [`docs/migration/REPORT.md`](docs/migration/REPORT.md) for the full migration and verification report.
+The preserved AVERO workspace (Liquid Glass styling, animations, responsive layout, 15 modules, Phase 2 workbenches and the `/api/phase2/*` backend) now lives at **`/workspace`**. The root **`/`** and the other public routes are the Phase 3 public website (design preview, local only, pending owner approval). See [`docs/migration/REPORT.md`](docs/migration/REPORT.md) for the migration report and [`docs/design/REPORT.md`](docs/design/REPORT.md) for the public website design report.
 
 ## Quick start
 
@@ -64,7 +64,7 @@ Runtime workspace data lives in two JSON documents: `state.json` (research, draf
 
 ## Vercel readiness
 
-The project is Vercel-compatible (`next build`, Node runtime route handlers, dynamic API routes, `maxDuration = 60`, no local-only APIs) and prepared for `https://avero.sperialhq.com`, but **was not deployed during this migration**.
+The project is Vercel-compatible (`next build`, Node runtime route handlers, dynamic API routes, `maxDuration = 60`, no local-only APIs). The Phase 1/2 migration was deployed and verified at `https://avero.sperialhq.com` (commit `121fc95`, Vercel project `avero`). **The Phase 3 public website redesign is intentionally local and uncommitted/unpushed until the owner approves the design — do not deploy it yet.**
 
 To deploy later:
 
@@ -77,9 +77,20 @@ To deploy later:
 
 ```
 app/
-  layout.tsx              Metadata (title, favicon, metadataBase from NEXT_PUBLIC_SITE_URL)
-  page.tsx                Renders <AveroApp />
-  globals.css             Verbatim original stylesheet
+  layout.tsx              Root metadata (title, favicon, metadataBase from NEXT_PUBLIC_SITE_URL) + #app wrapper
+  globals.css             Verbatim original dashboard stylesheet (untouched by Phase 3)
+  workspace/page.tsx      Renders <AveroApp /> — the preserved dashboard (moved verbatim from app/page.tsx)
+  (site)/                 Public website route group (own layout + metadata per page)
+    layout.tsx            PublicNav + RevealOnScroll + PublicFooter, imports app/site.css
+    page.tsx              /            Home (premium landing, authentic workspace preview)
+    growth/page.tsx       /growth      7 categories / 36 capabilities
+    pricing/page.tsx      /pricing     Proposed plans (design-only), comparison, FAQs
+    about/page.tsx        /about       Mission, vision, philosophy, technology, direction
+    login/page.tsx        /login       Auth design preview (design-only, no auth)
+    register/page.tsx     /register    Registration design preview (design-only)
+    terms/page.tsx        /terms       Placeholder legal page (Pending)
+    privacy/page.tsx      /privacy     Placeholder legal page (Pending)
+  site.css                Public design system, scoped under .av-site / .av-* (never targets #app)
   api/phase2/
     status/route.ts       GET status (profile, provider, counts, integrations)
     profile/route.ts      GET, PUT MoonZee profile
@@ -96,8 +107,11 @@ components/
     ModuleScreen.tsx      The 14 non-overview modules (growth, presale, tabs, tables, etc.)
     Phase2Workbenches.tsx Assistant, research and content-studio workbenches
   app-context.ts          Context for shell-to-screen callbacks
+  site/                   Public website components (PublicNav, PublicFooter, GrowthPulse, GlobeVisual,
+                          GrowthCategoryNav, PricingPlans, AuthShell, AuthForm, SiteIcon, SiteLogo, RevealOnScroll)
 lib/
   types.ts, data.ts       Types and static navigation/content data
+  site-data.ts            Public website content (nav, 8 intelligence cards, workflow, 7/36 growth map, plans, FAQs)
   server/http.ts          JSON responses (Cache-Control: no-store), 1 MB body limit, error mapping
   server/store.ts         Storage adapter (file / Redis / ephemeral) + seed fallback
   server/ai.ts            Ollama / OpenAI-compatible provider resolution and language checks
@@ -107,8 +121,28 @@ data/
   seed/                   Committed seed documents (bundled fallback for empty stores)
   phase2/                 Git-ignored local runtime store
 public/                   Original logos and app icons
+public/assets/site/       dashboard-preview.png — authentic capture of the real /workspace window (1480x960)
 docs/migration/           Screenshots (original/migrated/diffs), test results, report
+docs/design/              Phase 3 design report, verification JSON, screenshots (desktop + mobile)
 ```
+
+## Phase 3 public website (design preview)
+
+All public routes share the original AVERO brand only — original logo (`public/assets/avero-symbol.png`), soft glass canvas, carbon black, lime accent and blue precision accent, Inter / Segoe UI, Liquid Glass surfaces and the original stroke-icon language. No new logo, palette or external template was introduced.
+
+| Route | Purpose | Status |
+| --- | --- | --- |
+| `/` | Premium landing page: tagline, platform, 8 Growth Intelligence cards, workflow, authentic workspace preview, opportunities, global intelligence, capabilities, AI workflow concepts, final CTA | Design preview |
+| `/growth` | All Growth Solutions: 7 categories, 36 capabilities, sticky category navigation, availability legend and honest notices | Capability map |
+| `/pricing` | Free / Pro / Business **proposed** plans, monthly/yearly toggle (design-only), comparison table, FAQs | Prices/limits are placeholders; no payments |
+| `/about` | Introduction, Mission, Vision, Growth philosophy, Technology, Autonomous intelligence vision, Organic growth approach, Future development direction | Independent platform; MoonZee is the initial pilot workspace only |
+| `/login`, `/register` | Auth screens as **design previews** — uncontrolled forms, `method="post"`, submit/social/forgot buttons only show an inline notice; nothing is sent or stored | No real authentication |
+| `/terms`, `/privacy` | Real placeholder pages labelled "Legal · Pending" / "In preparation" | No legal text invented |
+| `/workspace` | The complete preserved dashboard (15 modules, 3 workbenches, charts, APIs) | Accessible for owner testing; not protected by auth |
+
+Honesty rules baked into the copy and data: availability labels are `In workspace today`, `In development`, `On the roadmap`; no capability is claimed to guarantee traffic, followers, sales, conversions or viral results; no fabricated stats, customers, partnerships or testimonials; no claim of live integrations or autonomous agents today; `/workspace` is demo/illustrative data and is **not** represented as secure. Auth/legal pages set `robots: { index: false, follow: true }`.
+
+The public stylesheet is scoped under `.av-site` / `.av-*` and the root layout and `app/globals.css` were not modified, so the dashboard is pixel-identical to before the move.
 
 ### API summary
 
@@ -148,6 +182,15 @@ Run on the migrated production build (`node node_modules/next/dist/bin/next star
 - Redis storage tests (mock Upstash REST) — **12/12 passed** (`docs/migration/redis-test-results.json`), including auto-selection on Vercel with Upstash env.
 - AI provider tests (mock OpenAI-compatible endpoint) — **16/16 passed** (`docs/migration/ai-provider-test-results.json`): approval gate blocks calls, approved chat (English/Urdu/Roman Urdu), draft generation + language mismatch guard, research generation.
 - Browser UI E2E (Playwright + Chrome) — **34/34 passed** (`docs/migration/ui-test-results.json`), desktop + mobile, zero console warnings/errors, page errors or failed requests.
+
+### Phase 3 public website verification (local production build, `http://127.0.0.1:4180`)
+
+- `npm run lint` — 0 errors, 0 warnings; `npm run typecheck` — passed; `npm run build` — passed (Next.js 16.5.3: 11 static pages + 6 dynamic API routes, `/workspace` still static).
+- Responsive matrix — **803/803 passed** (`docs/design/verification/site-matrix.json`): 9 routes (`/`, `/growth`, `/pricing`, `/about`, `/login`, `/register`, `/terms`, `/privacy`, `/workspace`) × 5 widths (1920, 1440, 1024, 768, 390): HTTP 200, no horizontal overflow or visible overflow offenders, single H1 (public), loaded images/logo, all scroll-reveal elements revealed, accessible control names, robots rules, zero console/page errors, failed requests or HTTP ≥ 400, and 16 internal links all resolving 200.
+- Interaction flows — **151/151 passed** (`docs/design/verification/site-flows.json`): desktop SPA nav tour with active indicators and scroll reset, logo home link, mobile menu (open/Escape/scroll-lock/navigation/CTA), pricing billing toggle + FAQ + CTAs, growth anchor + scroll-spy (7 categories, 36 capabilities, 6/6/5/5/5/5/4), auth design-only behavior (show/hide toggle, inline notices, zero network requests, no browser storage), legal placeholders and About honesty checks.
+- Dashboard preservation — `app/workspace/page.tsx` is byte-identical to `HEAD:app/page.tsx`; `app/globals.css`, `app/layout.tsx`, `components/`, `lib/server/`, `app/api/`, `next.config.ts`, `vercel.json`, `package.json` have zero diffs. Workspace flow run — **49/50** (`docs/design/verification/workspace-flow.json`); the single failure is the Vercel-only `x-matched-path` header check, inapplicable to a local server. Pixel parity vs the Phase 2 production dashboard baseline — **byte-identical** desktop (1440×1000) and mobile (390×844), 0 differing pixels (`docs/design/verification/workspace-pixel-parity.json`).
+- API smoke — **10/10 passed** (`docs/design/verification/api-smoke.json`): GET status/profile/research/chat/drafts return seeded data with `no-store`, invalid POST/PATCH bodies rejected (400), unknown draft → 404, PATCH-only draft route → 405 on GET.
+- Screenshots — `docs/design/screenshots/desktop/` (1440×900) and `docs/design/screenshots/mobile/` (390×844): full-page captures of the six public pages plus terms/privacy and the preserved workspace, with `capture-log.json`.
 
 ## Migration docs
 

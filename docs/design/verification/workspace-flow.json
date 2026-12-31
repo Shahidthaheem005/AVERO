@@ -1,0 +1,312 @@
+{
+  "base": "http://127.0.0.1:4180",
+  "ranAt": "2026-12-31T05:25:31.182Z",
+  "passed": 49,
+  "failed": 1,
+  "results": [
+    {
+      "name": "Homepage main document HTTP 200",
+      "ok": true,
+      "detail": "status=200 url=http://127.0.0.1:4180/workspace server=undefined"
+    },
+    {
+      "name": "Served by Vercel with matched path /",
+      "ok": false,
+      "detail": "x-matched-path=undefined cache=undefined"
+    },
+    {
+      "name": "Page title is AVERO · Growth intelligence",
+      "ok": true,
+      "detail": "AVERO · Growth intelligence"
+    },
+    {
+      "name": "HTML lang=en",
+      "ok": true,
+      "detail": "en"
+    },
+    {
+      "name": "App window rendered",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "15 navigation items rendered",
+      "ok": true,
+      "detail": "15"
+    },
+    {
+      "name": "15 nav labels present",
+      "ok": true,
+      "detail": "Overview|AI Research|Viral intelligence|Content studio|Visual studio|Social media|Campaigns|SEO & Google|Growth center|Analytics|Leads & clients|MoonZee presale|AI assistant|Activity & approvals\n3|Settings"
+    },
+    {
+      "name": "Initial view is Overview",
+      "ok": true,
+      "detail": "AVERO | / | Overview | Overview"
+    },
+    {
+      "name": "Overview hero shows 340 growth runs",
+      "ok": true,
+      "detail": "WORKSPACE PULSE | DEMO DATA | Growth runs today | 340 | Sample activity |  | Illustrative workflow activity across MoonZ"
+    },
+    {
+      "name": "Pulse chart rendered on Overview",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Brand logos loaded",
+      "ok": true,
+      "detail": "[[\"/assets/favicon.png\",true,64],[\"/assets/avero-symbol.png\",true,747]]"
+    },
+    {
+      "name": "No Phase 2 API call before search input (preserved quirk)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "Module research renders (Research)",
+      "ok": true,
+      "detail": "AVERO | / | AI Research | AI Research |  | Explore markets, audiences and competitor signals before choosing y"
+    },
+    {
+      "name": "Module viral renders (Viral)",
+      "ok": true,
+      "detail": "AVERO | / | Viral intelligence | Viral intelligence |  | Spot relevant conversations and turn them into though"
+    },
+    {
+      "name": "Module content renders (Content studio)",
+      "ok": true,
+      "detail": "AVERO | / | Content studio | Content studio |  | Plan drafts and approvals in a single, brand-aware workspace."
+    },
+    {
+      "name": "Module creative renders (Visual studio)",
+      "ok": true,
+      "detail": "AVERO | / | Visual studio | Visual studio |  | A calm home for campaign concepts, brand assets and creative re"
+    },
+    {
+      "name": "Module social renders (Social)",
+      "ok": true,
+      "detail": "AVERO | / | Social media | Social media |  | Review channel status and organize social activity without live c"
+    },
+    {
+      "name": "Module campaigns renders (Campaigns)",
+      "ok": true,
+      "detail": "AVERO | / | Campaigns | Campaigns |  | Plan organic and optional paid campaigns with clear objectives and revi"
+    },
+    {
+      "name": "Module seo renders (SEO)",
+      "ok": true,
+      "detail": "AVERO | / | SEO & Google | SEO & Google |  | Organize SEO research and technical checks without implying live "
+    },
+    {
+      "name": "Module growth renders (Growth center)",
+      "ok": true,
+      "detail": "AVERO | / | Growth center | Growth center |  | Coordinate insight across the platform and shape the next pract"
+    },
+    {
+      "name": "Module analytics renders (Analytics)",
+      "ok": true,
+      "detail": "AVERO | / | Analytics | Analytics |  | Explore sample chart layouts and comparison controls; no live data is c"
+    },
+    {
+      "name": "Module leads renders (Leads)",
+      "ok": true,
+      "detail": "AVERO | / | Leads & clients | Leads & clients |  | Organize potential leads and follow-up context; no scraping"
+    },
+    {
+      "name": "Module presale renders (MoonZee presale)",
+      "ok": true,
+      "detail": "AVERO | / | MoonZee presale | MoonZee presale |  | A staged view of the MNZ presale journey and its owner-defi"
+    },
+    {
+      "name": "Module assistant renders (AI assistant)",
+      "ok": true,
+      "detail": "AVERO | / | AI assistant | AI assistant |  | A context-aware MoonZee workspace with live local-provider status"
+    },
+    {
+      "name": "Module activity renders (Activity)",
+      "ok": true,
+      "detail": "AVERO | / | Activity & approvals | Activity & approvals |  | Review recent prototype activity, pending approva"
+    },
+    {
+      "name": "Module settings renders (Settings)",
+      "ok": true,
+      "detail": "AVERO | / | Settings | Settings |  | Manage prototype preferences, business context and future-ready permissio"
+    },
+    {
+      "name": "All 15 sidebar modules visited and rendered",
+      "ok": true,
+      "detail": "15/15 including Overview"
+    },
+    {
+      "name": "Search input triggers 4 Phase 2 GETs on production",
+      "ok": true,
+      "detail": "[\"GET /api/phase2/drafts 200\",\"GET /api/phase2/research 200\",\"GET /api/phase2/chat 200\",\"GET /api/phase2/status 200\"]"
+    },
+    {
+      "name": "Search results render for 'a'",
+      "ok": true,
+      "detail": "5"
+    },
+    {
+      "name": "Content workbench shows production seed draft after load",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "name": "Seed draft content loaded from production API",
+      "ok": true,
+      "detail": "len=1360"
+    },
+    {
+      "name": "Assistant workbench loaded with provider status",
+      "ok": true,
+      "detail": "Local Ollama · unavailable"
+    },
+    {
+      "name": "Research workbench shows production seed report",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "name": "Overview 7-day toggle active",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Overview chart toggles to bars",
+      "ok": true,
+      "detail": "is-active"
+    },
+    {
+      "name": "Notifications popover opens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Mark read clears notification indicator and shows toast",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Header business menu opens with MoonZee",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Desktop flow had zero console warnings/errors",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "Desktop flow had zero page errors",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "Desktop flow had zero failed requests",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "Desktop flow had zero HTTP >= 400 responses",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "Mobile homepage HTTP 200",
+      "ok": true,
+      "detail": "status=200"
+    },
+    {
+      "name": "Mobile sidebar off-canvas initially",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile menu opens sidebar overlay",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile nav navigates to MoonZee presale and closes sidebar",
+      "ok": true,
+      "detail": "AVERO | / | MoonZee presale | MoonZee presale |  | A staged view of the MNZ presale journey and its "
+    },
+    {
+      "name": "Mobile flow had zero console warnings/errors",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "Mobile flow had zero page errors",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "Mobile flow had zero failed requests",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "Mobile flow had zero HTTP >= 400 responses",
+      "ok": true,
+      "detail": "[]"
+    }
+  ],
+  "apiCalls": [
+    {
+      "method": "GET",
+      "url": "/api/phase2/drafts",
+      "status": 200,
+      "from": "desktop"
+    },
+    {
+      "method": "GET",
+      "url": "/api/phase2/research",
+      "status": 200,
+      "from": "desktop"
+    },
+    {
+      "method": "GET",
+      "url": "/api/phase2/chat",
+      "status": 200,
+      "from": "desktop"
+    },
+    {
+      "method": "GET",
+      "url": "/api/phase2/status",
+      "status": 200,
+      "from": "desktop"
+    },
+    {
+      "method": "GET",
+      "url": "/api/phase2/drafts",
+      "status": 200,
+      "from": "desktop"
+    },
+    {
+      "method": "GET",
+      "url": "/api/phase2/research",
+      "status": 200,
+      "from": "desktop"
+    },
+    {
+      "method": "GET",
+      "url": "/api/phase2/chat",
+      "status": 200,
+      "from": "desktop"
+    },
+    {
+      "method": "GET",
+      "url": "/api/phase2/status",
+      "status": 200,
+      "from": "desktop"
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "requestFailures": [],
+  "badResponses": []
+}

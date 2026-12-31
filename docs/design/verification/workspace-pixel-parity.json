@@ -1,0 +1,32 @@
+{
+  "comparedAt": "2026-12-31T05:49:33.065Z",
+  "baseline": "docs/migration/screenshots/migrated (Phase 1) = Phase 2 production / (prod-verify), dashboard at 1440x1000 and 390x844, reducedMotion=reduce",
+  "current": "/workspace at http://127.0.0.1:4180 (workspace-verify run, same harness flags)",
+  "note": "The one Vercel-header check in workspace-verify is inapplicable to a local server; all functional checks passed.",
+  "comparisons": [
+    {
+      "label": "desktop-1440x1000",
+      "sameSize": true,
+      "width": 1440,
+      "height": 1000,
+      "totalPixels": 1440000,
+      "differingPixels": 0,
+      "differingPercent": 0,
+      "maxChannelDelta": 0,
+      "meanChannelDelta": 0,
+      "byteIdentical": true
+    },
+    {
+      "label": "mobile-390x844",
+      "sameSize": true,
+      "width": 390,
+      "height": 844,
+      "totalPixels": 329160,
+      "differingPixels": 0,
+      "differingPercent": 0,
+      "maxChannelDelta": 0,
+      "meanChannelDelta": 0,
+      "byteIdentical": true
+    }
+  ]
+}
